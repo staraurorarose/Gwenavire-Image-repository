@@ -28,3 +28,6 @@ Existing character subfolders include Roommate_Supervillain/Jin_Park/ and Skybou
 - This repository is public: never upload private prompts, hidden identities, unreleased lore, confidential notes or private repository contents. Only store artwork and metadata intended for public release.
 - Confirm actual upload success and exact destination. If binary transfer is unsupported, state the limitation and provide a manual upload path; never substitute text for an image.
 - Update this guide when project paths or conventions change.
+
+## Published link preservation and asset indexes
+Existing image paths and filenames must remain unchanged because published story image-guide links depend on them. Index assets in place. Consult Love_Crime/ASSETS.md, Roommate_Supervillain/ASSETS.md and Skybound/ASSETS.md before searching individual files. Keep unverified metadata explicitly labeled; never infer approval from presence in the repository.
